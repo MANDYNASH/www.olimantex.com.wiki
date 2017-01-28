@@ -1,0 +1,6 @@
+            WHO WE ARE
+Founded in spain from nigeria in 2016 OLIMANTEX,S.L is becoming a leading company devoting on the research & development, and offering fiber connectivity network solutions for carriers, ISPs, content providers and networks. and ubiquiti network unifi AP AC LR With a few years of development and accumulation, we have owned strong and professional teams covering ubiquiti network unifi AP AC LR and optical communication product R&D, systematic solution and supply around the word , 
+
+We are doing business with more and more worldwide well-known corporations like Twitch, LinkedIn, Netflix, CloudFlare, Google Fiber and Apple, who have put large volume of our products into their Data Center or Cloud Computing application and speak highly of our service and products.
+
+The 2017 sales will surge to around 300 million RMB from 100 million RMB in 2016, as statistics predicts. Moreover, this number will approach 1.5 billion in the coming five years. OLIMANTEX,S.L COMMUNITION aims to be the top supplier of ubiquiti network unifi AP AC LR and optical communication products.
